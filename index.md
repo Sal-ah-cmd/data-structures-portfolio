@@ -1,6 +1,7 @@
 # Salaheddine Ezzaarate
 Data Science Student  
 UNC Charlotte
+
 ---
 
 <!--
@@ -18,6 +19,8 @@ Hello! my name is Salaheddine Ezzaarate and this is my Data portfolio. My hobbie
 - [Projects](projects.md)
 - [LinkedIn](https://www.linkedin.com/in/salaheddine-e-907a24246/)
 
+{% assign resume = site.static_files | where: "path", "/files/resume.pdf" | first %}{% if resume %}
 ## Resume
 
-<iframe src="files/resume.pdf" width="100%" height="600px"></iframe>
+[View my resume (PDF)](files/resume.pdf){:target="_blank"}
+{% endif %}

@@ -5,8 +5,9 @@ Can signals from market networks, financial text sentiment, anomaly detection, a
 
 Team: Brandon, Fatima, Grace, Rishi, Salah. The research question, stress label rule, signals, baselines and evaluation design were decided as a group.
 
-Final report:
-<iframe src="files/RGBFS_Final_Report.pdf" width="100%" height="600px"></iframe>
+Code: [github.com/rishimaroju25/RGBFS](https://github.com/rishimaroju25/RGBFS)
+
+Final report: [View the report (PDF)](../files/RGBFS_Final_Report.pdf){:target="_blank"}
 
 ## Setup (once)
 

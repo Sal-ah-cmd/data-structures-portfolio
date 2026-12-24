@@ -1,0 +1,62 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// Top navigation
+#header nav {
+  display: block;
+  box-sizing: border-box;
+  padding: 0 20px;
+  max-width: 690px;
+  background: none;
+
+  ul li.page {
+    float: left;
+    margin-right: 24px;
+
+    a {
+      margin: 0;
+      padding: 10px 0;
+      line-height: 30px;
+      color: #d7cfbe;
+      background: none;
+      border: 0;
+      border-radius: 0;
+      box-shadow: none;
+    }
+
+    a:hover {
+      color: #ffeb9b;
+    }
+
+    a[aria-current] {
+      color: #ffcc00;
+    }
+  }
+
+  ul li.github {
+    float: right;
+  }
+}
+
+@media screen and (max-width: 720px) {
+  // The theme hides its header links on phones; keep ours visible.
+  #header {
+    margin-top: 0;
+  }
+
+  section {
+    margin-top: 60px;
+  }
+
+  // Let long file names wrap so tables and text fit the screen.
+  :not(pre) > code {
+    overflow-wrap: anywhere;
+  }
+
+  td code {
+    margin: 0;
+    padding: 0;
+  }
+}

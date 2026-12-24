@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+{% seo %}
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include head-custom.html %}
+  </head>
+  <body>
+    <div id="header">
+      <nav aria-label="Main">
+        <ul>
+          <li class="page"><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
+          <li class="page"><a href="{{ '/projects.html' | relative_url }}"{% if page.url contains '/projects' %} aria-current="page"{% endif %}>Projects</a></li>
+          <li class="page"><a href="{{ '/blog.html' | relative_url }}"{% if page.url contains '/blog' %} aria-current="page"{% endif %}>Blog</a></li>
+          <li class="github"><a href="{{ site.github.repository_url }}">GitHub</a></li>
+        </ul>
+      </nav>
+    </div><!-- end header -->
+
+    <div class="wrapper">
+
+      <section>
+        <div id="title">
+          <h1>{{ site.title | default: site.github.repository_name }}</h1>
+          <p>{{ site.tagline | default: site.description | default: site.github.project_tagline }}</p>
+          <hr>
+          <span class="credits left">Project maintained by <a href="{{ site.github.owner_url }}">{{ site.github.owner_name }}</a></span>
+          <span class="credits right">Hosted on GitHub Pages &mdash; Theme by <a href="https://twitter.com/mattgraham">mattgraham</a></span>
+        </div>
+
+        {% if page.url contains '/projects/' %}
+        <p class="back"><a href="{{ '/projects.html' | relative_url }}">&larr; Back to Projects</a></p>
+        {% elsif page.url contains '/blog/' %}
+        <p class="back"><a href="{{ '/blog.html' | relative_url }}">&larr; Back to Blog</a></p>
+        {% elsif page.url != '/' %}
+        <p class="back"><a href="{{ '/' | relative_url }}">&larr; Back to Home</a></p>
+        {% endif %}
+
+        {{ content }}
+
+      </section>
+
+    </div>
+  </body>
+</html>
